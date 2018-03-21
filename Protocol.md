@@ -35,7 +35,7 @@
 
 # integrate with us
 
-leonid@cder.io
+> leonid@cder.io
 
 > https://cder.io
 
