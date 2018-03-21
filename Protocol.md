@@ -37,7 +37,7 @@ Description
 * _Step 4_
 * When certain event/condition happens, CDER protocol distributes funds following configured rules of derivative contract
 
-# integrate with us
+# Integrate with us
 
 leonid@cder.io
 
