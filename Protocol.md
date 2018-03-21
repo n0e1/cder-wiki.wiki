@@ -1,6 +1,6 @@
 **HYBRID exchange protocol**
 
-
+Description 
 
 # Scheme
 
@@ -29,9 +29,13 @@
 # How It Works: Liquidity Sharing Via Protocol
 
 * _Step 1_
+Exchange 1 places a SELL order to CDER orderbook via protocol API and transfers funds to CDER’s smart contract
 * _Step 2_
+Exchange 2 places a BUY order to CDER orderbook and transfer funds to the same CDER’s smart contract.
 * _Step 3_
+Two order matched
 * _Step 4_
+When certain event/condition happens, CDER protocol distributes funds following configured rules of derivative contract
 
 # integrate with us
 
@@ -42,6 +46,7 @@
 # Read blog
 
 medium.com/@cder
+
 
 
 ***
