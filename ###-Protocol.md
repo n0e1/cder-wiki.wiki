@@ -9,3 +9,5 @@
 4. Exchange layer - **Frontend & Backend** (Exchange engine)
 
 5. External layer - **Customers & Apps** (Trading API, external services, traders, etc)
+
+
