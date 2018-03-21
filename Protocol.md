@@ -39,13 +39,14 @@ Description
 
 # integrate with us
 
-> leonid@cder.io
+leonid@cder.io
 
-> https://cder.io
+[cder.io](https://cder.io)
 
 # Read blog
 
-medium.com/@cder
+[medium.com/@cder](medium.com/@cder)
+
 
 
 
