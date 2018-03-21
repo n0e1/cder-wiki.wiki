@@ -1,3 +1,7 @@
+**HYBRID exchange protocol**
+
+
+
 # Scheme
 
 0. Baseline - **Blockchain Ethereum** (Existing trusted blockchain platform)
@@ -13,8 +17,6 @@
 5. External layer - **Customers & Apps** (Trading API, external services, traders, etc)
 
 
-***
-
 # Features
 
 1. Shares liquidity between liquidity-consuming exchanges and equivalent protocols
@@ -24,11 +26,22 @@
 5. Lowest listing fees for custom derivative contracts
 6. All trades based on safe protocol: no user funds are under exchange management
 
+# How It Works: Liquidity Sharing Via Protocol
+
+* _Step 1_
+* _Step 2_
+* _Step 3_
+* _Step 4_
 
 # integrate with us
 
 leonid@cder.io
-cder.io
+
+> https://cder.io
 
 # Read blog
 
+medium.com/@cder
+
+
+***
