@@ -1,4 +1,4 @@
-Table of contents
+## Table of contents
 
 * [What is CDER?](#a1)
 * [What is a Perpetual Contract?](#a2)
@@ -13,35 +13,50 @@ Table of contents
 * [Does CDER use a Hot Wallet?](#a11)
 * [If I have a problem, who do I contact?](#a12)
 
+
+***
+
 <a name="a1"></a>
 #### What is CDER?
 
 CDER is a trading platform. In cder.io you can insure risks by performing transactions with futures, swaps and options. The underlying asset for them are crypto-currencies and token projects, raise funds with the help of ICO.
+
+***
 
 <a name="a2"></a>
 #### What is a Perpetual Contract?
 
 A Perpetual Contract is a product similar to a traditional Futures Contract in how it trades, but does not have an expiry, so you can hold a position for as long as you like. Perpetual Contracts trade like spot, tracking the underlying Index Price closely. It achieves this via the mechanics of a Funding component.
 
+***
+
 <a name="a3"></a>
 #### What is a Futures contract?
 
 A Futures Contract is an agreement to buy or sell a commodity, currency or other instrument at a predetermined price at a specified time in the future.
+
+***
 
 <a name="a4"></a>
 #### What maturity does CDER offer on its contracts?
 
 CDER offers perpetual contracts and many different fixed-date expiries.
 
+***
+
 <a name="a5"></a>
 #### What is a Bid and an Ask?
 
 A Bid is a standing order where the trader wishes to buy a contract at a specified price and quantity. An Ask is a standing order where the trader wishes to sell a contract at a specified price and quantity.
 
+***
+
 <a name="a6"></a>
 #### Does CDER offer leverage?
 
 Yes, CDER offers leverage on all of its products.
+
+***
 
 <a name="a7"></a>
 #### How much leverage does CDER offer?
@@ -50,25 +65,35 @@ The amount of leverage CDER offers varies from product to product. Leverage is d
 
 The highest leverage CDER offers is up to 25X leverage.
 
+***
+
 <a name="a8"></a>
 #### What is Initial Margin?
 
 Initial Margin is the minimum amount of Ethereum you must transfer to smart contract to open a position.
+
+***
 
 <a name="a9"></a>
 #### What is Maintenance Margin?
 
 Maintenance Margin is the minimum amount of Ethereum you must hold to keep a position open.
 
+***
+
 <a name="a10"></a>
 #### Are there fees to trade?
 
 Yes, CDER charges a trading fee on every completed trade.
 
+***
+
 <a name="a11"></a>
 #### Does CDER use a Hot Wallet?
 
 No, CDER hasn't wallet.  
+
+***
 
 <a name="a12"></a>
 #### If I have a problem, who do I contact?
