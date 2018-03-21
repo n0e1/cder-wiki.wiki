@@ -9,7 +9,7 @@ CDER.IO contract is a derivative (futures, option or swap) with the terms set ou
 #### What types of contracts are there?
 On our platform, you can have transactions with three types of contracts:
 
-* [futures](https://github.com/n0e1/cder-wiki/blob/master/Futures_Contract.md)
+* [futures](https://github.com/n0e1/cder-wiki/wiki/Futures-Contract)
 * options
 * swaps
 
