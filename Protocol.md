@@ -16,7 +16,7 @@ Description
 
 5. External layer - **Customers & Apps** (Trading API, external services, traders, etc)
 
-![Universal protocol of derivative financial instruments](https://github.com/n0e1/cder-wiki/blob/master/Cder_protocol.png)
+![Universal protocol of derivative financial instruments](https://github.com/n0e1/cder-wiki/blob/master/protocol_s.PNG)
 
 # Features
 
