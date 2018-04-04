@@ -13,7 +13,7 @@ We strongly recommend to install Metamask before any trading operations. CDER we
 
 Click on “Get Metamask” and you will be redirected to Google Chrome Web Store to Metamask page. Click the button “Added to chrome” and then “Install application”.
 
-![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/2.png)
+![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/2-1.png)
 
 ### 2. Metamask registration process
 
