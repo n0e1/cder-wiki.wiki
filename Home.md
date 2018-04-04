@@ -28,7 +28,7 @@ When you place buy or sell orders, the order amount is transferred to a smart co
 
 If you want to get acquainted with the CDER.IO platform, we recommend to do that following these steps:
 
-1. Read the platform guidelines and [FAQ](https://github.com/n0e1/cder-wiki/wiki/FAQ)
+1. Read the [How-to-start](https://github.com/n0e1/cder-wiki/wiki/How-to-start) guideline and [FAQ](https://github.com/n0e1/cder-wiki/wiki/FAQ)
 2. Read about [types of contracts](https://github.com/n0e1/cder-wiki/wiki/Contracts) traded on CDER.IO
 3. Learn about [types of orders](https://github.com/n0e1/cder-wiki/wiki/Order-Types) and [rules for their placing](https://github.com/n0e1/cder-wiki/wiki/Order-placing)
 4. Read about the terms of [leverage use](https://github.com/n0e1/cder-wiki/wiki/Leverage) and the position liquidation methods
