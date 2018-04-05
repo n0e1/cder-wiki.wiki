@@ -10,8 +10,8 @@ There are no conventional cryptocurrency exchange operations on CDER.IO. Only de
 
 Main trading pair - ETH/fBTC (Ethereum/Bitcoin futures)
 
-Unlike with centralized exchanges, you don’t have to top up your balance and worry about funds safety and withdrawal when trading on CDER.IO. All the money is on your wallets and under your control. 
-When you place buy or sell orders, the order amount is transferred to a smart contract. If the order is canceled, you get a full refund. If the order is filled, a bilateral operation is carried out and stored in the Ethereum blockchain. All derivatives have ERC20 standard and are, in effect, individual cryptocurrencies.
+Unlike centralized exchanges, you don’t have to top up your balance or worry about funds safety and withdrawal when trading on CDER.IO. All the money is in your wallet and under your control. 
+When you place buy or sell orders, the order amount is transferred to a smart contract. If the order is canceled, you get a full refund. If the order is filled, a bilateral operation is carried out and stored in the Ethereum blockchain. All derivatives use the ERC20 standard and are, in effect, individual cryptocurrencies.
 
  
 
@@ -26,7 +26,7 @@ When you place buy or sell orders, the order amount is transferred to a smart co
 
 ### How to use the platform:
 
-If you want to get acquainted with the CDER.IO platform, we recommend to do that following these steps:
+To get acquainted with the CDER.IO platform, we recommend following steps:
 
 1. Read the [How-to-start](https://github.com/n0e1/cder-wiki/wiki/How-to-start) guideline and [FAQ](https://github.com/n0e1/cder-wiki/wiki/FAQ)
 2. Read about [types of contracts](https://github.com/n0e1/cder-wiki/wiki/Contracts) traded on CDER.IO
@@ -35,4 +35,4 @@ If you want to get acquainted with the CDER.IO platform, we recommend to do that
 5. If you come across unfamiliar terms, you can always find their definition in Terminology
 6. Find out more about platform [fees](https://github.com/n0e1/cder-wiki/wiki/Fees)
 
-We encourage all our new users to try out the platform features on our sandbox testing exchange test.cder.io. Your orders will be filled only on testnet but you will be able to see at first hand all features of the platform. 
+We encourage all our new users to try out the platform features on our sandbox testing exchange test.cder.io. Your orders will be filled only on testnet, but you'll be able to see all of the platform's features first hand.
