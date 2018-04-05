@@ -24,11 +24,13 @@ After Metamask is successfully installed, click on the new foxy icon on the left
 Accept “Privacy Notice” and “Terms of Use”.
 
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/4-1.png)
+
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/5-1.png)
 
 Choose a strong password and save the Metamask control phrase to retrieve an access in case you forget your password.
 
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/6-1.png)
+
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/7-1.png)
 
 ### 3. Choosing testnet
@@ -40,6 +42,7 @@ Click on “Main Network” on the top bar and choose “Ropsten Test Network”
 Click on “Buy” and then on “Ropsten test faucet”
 
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/9-1.png)
+
 ![](https://github.com/n0e1/cder-wiki/blob/master/images/wiki/10-1.png)
 
 A new page will open in your browser - https://faucet.metamask.io/
