@@ -1,6 +1,6 @@
 **HYBRID exchange protocol**
 
-Description 
+Protocol of derivatives and liquidity exchange.
 
 # Scheme
 
