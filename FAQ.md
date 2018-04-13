@@ -19,14 +19,14 @@
 <a name="a1"></a>
 #### What is CDER?
 
-CDER is a trading platform. In cder.io you can insure risks by performing transactions with futures, swaps and options. The underlying asset for them are crypto-currencies and token projects, raise funds with the help of ICO.
+CDER is a trading platform. In cder.io you can insure against risks by performing transactions with futures, swaps and options. The underlying assets for them are crypto-currencies and token projects.
 
 ***
 
 <a name="a2"></a>
 #### What is a Perpetual Contract?
 
-A Perpetual Contract is a product similar to a traditional Futures Contract in how it trades, but does not have an expiry, so you can hold a position for as long as you like. Perpetual Contracts trade like spot, tracking the underlying Index Price closely. It achieves this via the mechanics of a Funding component.
+A Perpetual Contract is a product similar to a traditional Futures Contract in how it trades, but does not have an expiration, so you can hold a position for as long as you like. Perpetual Contracts trade like spot, tracking the underlying Index Price closely. It achieves this via the mechanics of a Funding component.
 
 ***
 
@@ -40,7 +40,7 @@ A Futures Contract is an agreement to buy or sell a commodity, currency or other
 <a name="a4"></a>
 #### What maturity does CDER offer on its contracts?
 
-CDER offers perpetual contracts and many different fixed-date expiries.
+CDER offers perpetual contracts and many different fixed-date expirations.
 
 ***
 
@@ -61,7 +61,7 @@ Yes, CDER offers leverage on all of its products.
 <a name="a7"></a>
 #### How much leverage does CDER offer?
 
-The amount of leverage CDER offers varies from product to product. Leverage is determined by the Initial Margin and Maintenance Margin Levels. These levels specify the minimum equity you must hold in your Ethereum wallet to enter and maintain positions. Leverage is not a fixed multiplier but rather a minimum equity requirement. You can see the minimum Initial Margin and Maintenance Margin levels for all products here.
+The amount of leverage CDER offers varies from product to product. Leverage is determined by the Initial Margin and Maintenance Margin Levels. These levels specify the minimum equity you must hold in your Ethereum wallet to enter and maintain positions. Leverage is not a fixed multiplier, but rather a minimum equity requirement. You can see the minimum Initial Margin and Maintenance Margin levels for all products here.
 
 The highest leverage CDER offers is up to 25X leverage.
 
@@ -70,7 +70,7 @@ The highest leverage CDER offers is up to 25X leverage.
 <a name="a8"></a>
 #### What is Initial Margin?
 
-Initial Margin is the minimum amount of Ethereum you must transfer to smart contract to open a position.
+Initial Margin is the minimum amount of Ethereum you must transfer to a smart contract to open a position.
 
 ***
 
@@ -91,11 +91,11 @@ Yes, CDER charges a trading fee on every completed trade.
 <a name="a11"></a>
 #### Does CDER use a Hot Wallet?
 
-No, CDER hasn't wallet.  
+No, CDER doesn't have a wallet.  
 
 ***
 
 <a name="a12"></a>
 #### If I have a problem, who do I contact?
 
-Please email to support and a member of staff will contact you shortly.
+Please email Support and a member of staff will contact you shortly.
