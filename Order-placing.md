@@ -1,6 +1,6 @@
-To place an order, you need to choose the contract type you want to buy. After that, you need to choose the type of operation - buy or sell. Then you need to indicate the number of contracts you want to buy, specify the amount of leverage and press buy or sell button.
+To place an order, you need to choose the contract type you want to buy. After that, you need to choose the type of operation: Buy or sell. Then you need to indicate the number of contracts you want to buy, specify the amount of leverage and press the buy or sell button.
 
-Your order will be placed in 6 seconds after pressing the button. This delay happens because a smart contract is being created specifically for your order.
+Your order will be placed within 6 seconds after pressing the button. This delay happens because a smart contract is being created specifically for your order.
 After placing the order its status will be displayed in the field below.
 
 ### Order status consists of the following elements:
@@ -44,5 +44,5 @@ Position is a number of contracts you have purchased on CDER.IO.
 * #### Profitability 
 > Current position profitability percentage
 
-To close a position, the user needs to click on it, then decide, whether to close the position at a certain price (you need to specify the price) or close the position on the market immediately. 
+To close a position, click on it, then decide, whether to close the position at a certain price (you need to specify the price) or close the position on the market immediately. 
 You can place orders both from your Ethereum wallet and from your Margin Balance on our platform.
