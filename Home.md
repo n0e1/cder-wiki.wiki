@@ -16,13 +16,13 @@ When you place buy or sell orders, the order amount is transferred to a smart co
  
 
 ### Our advantages:
-<ul>
-<li>Decentralized peer-to-peer trading - derivatives buying and selling are carried out directly between market participants, funds are not transferred to the platform for trading</li>
-<li>Low fees: 0% for makers and 0.075% for takers</li>
-<li>User-friendly technical support</li>
-<li>Transaction safety - each transaction is recorded in the Ethereum blockchain.</li>
-<li>Leverage x25</li>
-</ul>
+
+* [Decentralized peer-to-peer trading](https://github.com/n0e1/cder-wiki/wiki/Decentralization) - derivatives buying and selling are carried out directly between market participants, funds are not transferred to the platform for trading
+* Low fees: 0% for makers and 0.075% for takers
+* User-friendly technical support
+* Transaction safety - each transaction is recorded in the Ethereum blockchain
+* Leverage x25
+
 
 ### How to use the platform:
 
