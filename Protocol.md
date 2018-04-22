@@ -1,6 +1,6 @@
 **HYBRID exchange protocol**
 
-CDER technology is based on a proprietary B2B protocol. It serves as a unit to build decentralized smart contracts for any digital assets’ derivatives
+CDER technology is based on a proprietary B2B protocol. It serves as a unit to build decentralized smart contracts for any digital assets derivatives
 
 # Scheme
 
